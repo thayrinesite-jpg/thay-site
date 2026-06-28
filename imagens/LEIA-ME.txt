@@ -1,0 +1,35 @@
+COMO COLOCAR AS IMAGENS DA LANDING PAGE
+========================================
+
+Coloque os arquivos nesta pasta (imagens) usando os nomes abaixo.
+Não precisa ter todas — coloque as que tiver. Eu uso placeholder no que faltar.
+
+Formatos aceitos: .jpg, .jpeg, .png, .webp (logo de preferência .png ou .svg)
+
+NOMES SUGERIDOS
+---------------
+1) hero.jpg
+   Foto principal, de destaque (você de jaleco branco fica linda no topo).
+   De preferência uma foto vertical ou em boa resolução.
+
+2) sobre.jpg
+   Foto para a seção "Quem sou eu" (pode ser a do sofá/consultório).
+
+3) introducao-alimentar.jpg
+   Imagem ligada à introdução alimentar (bebê comendo, mordedores, etc.).
+   Se quiser, pode ser o próprio infográfico "O papel da Fonoaudiologia".
+
+4) atuacao.jpg  (opcional)
+   Foto de atendimento, palestra ou escola (para a seção de competências).
+
+5) logo.png
+   Logo "Fada Falah" / @fadafalahpalhoca, se tiver. Fundo transparente é o ideal.
+
+DICAS
+-----
+- Pode renomear suas fotos atuais para esses nomes, ou me dizer qual foto
+  é de qual seção que eu ajusto.
+- Se tiver mais fotos boas, pode jogar aqui também com qualquer nome —
+  eu encaixo onde fizer sentido.
+
+Quando terminar de colocar as imagens, é só me avisar que eu começo a codar. :)
